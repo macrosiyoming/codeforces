@@ -11,36 +11,36 @@ from time import time
 
 input = sys.stdin.readline
 
-n = 0
-
-############ ---- Input Functions ---- ############
-def inp():
+def inp(): # 1) inp — For taking integer inputs.
     return(int(input()))
 
-def inlt():
+def inlt(): # 2) inlt — For taking List inputs.
     return(list(map(int,input().split())))
 
-def insr():
+def insr(): # 3) insr — For taking string inputs. Actually it returns a List of Characters, instead of a string, which is easier to use in Python, because in Python, Strings are Immutable.
     s = input()
     return(list(s[:len(s) - 1]))
 
-def invr():
+def invr(): # 4) invr — For taking space seperated integer variable inputs.
     return(map(int,input().split()))
 
 
-'''
-Just paste this template at the beginning of your Code.
+#._.-._.-._.-._.- start ._.-._.-._.-._.- # .* :☆ﾟ
 
-It comprises of 4 functions :-
-1) inp — For taking integer inputs.
-2) inlt — For taking List inputs.
-3) insr — For taking string inputs. Actually it returns a List of Characters, instead of a string, which is easier to use in Python, because in Python, Strings are Immutable.
-4) invr — For taking space seperated integer variable inputs.
-'''
+def c():
+    n = ''
 
-############ ---- Computation ---- ############
+    # sys.stdout.write(str(n) + "\n")
+    # sys.stdout.write(" ".join(map(str,list)) + "\n")
+
+#._.-._.-._.-._.- end ._.-._.-._.-._.- # .* :☆ﾟ
 
 
-############ ---- Output Functions ---- ############
-sys.stdout.write(str(n) + "\n")
-sys.stdout.write(" ".join(map(str,list)) + "\n")
+
+if __name__ == "__main__":
+    start = time()
+    c()
+    end = time()
+
+    if os.path.exists('input.txt'):
+        print(end-start)
