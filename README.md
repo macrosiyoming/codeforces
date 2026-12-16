@@ -5,6 +5,14 @@
 | Elo | Problem ID | Problem Name | Tags |
 | :--- | :--- | :--- | :--- |
 | 1000 | **1A** | Theatre Square | math |
+| 1000 | **118A** | String Task | implementation, strings |
+| 1000 | **69A** | Young Physicist | implementation, math |
+| 1000 | **58A** | Chat Room | greedy, strings |
+| 1000 | **122A** | Lucky Division | brute force, number theory |
+| 1000 | **230A** | Dragons | greedy, sortings |
+| 1000 | **479A** | Expression | brute force, math |
+| 1000 | **2297A** | Insert a Number | greedy |
+| 1000 | **2188B** | Seats | greedy |
 
 ### 800 ELO
 | Elo | Problem ID | Problem Name | Tags |
