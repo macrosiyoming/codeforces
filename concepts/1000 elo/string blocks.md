@@ -2,6 +2,8 @@ separate string into substrings where each of the substring are similar. could a
 
 > aaabbbccaddd -> aaa bbb cc a ddd
 
+#### where could it be used:
+- if the problem consists of dividing each distinct similar substrings where each needs computation
 #### setup:
 - add delimiters to the end/both sides which allows the code to distinguish each blocks
 - to split, either compare with i-1 or .split() in python
