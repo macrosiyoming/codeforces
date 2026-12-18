@@ -17,6 +17,8 @@
 | 1000 | **131A**   | cAPS lOCK          | implementation, strings    |
 | 1000 | **2188B**  | Seats              | greedy                     |
 | 1000 | **339B**   | Xenia and Ringroad | implementation             |
+| 1000 | **43A**    | Football           | strings                    |
+| 1000 | **500A**   | New Year Transportation | dfs and similar, graphs, implementation |
 
 ### 800 ELO
 | Elo | Problem ID | Problem Name | Tags |
